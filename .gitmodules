@@ -1,0 +1,3 @@
+[submodule "externals/project-system"]
+	path = externals/project-system
+	url = https://github.com/dotnet/project-system.git
