@@ -173,7 +173,8 @@
              Link="Linked/Tree/Dependencies/Subscriptions/IDependencySliceSubscriber.cs" />
 
     <!-- AppDesignerFolderProjectTreePropertiesProvider skipped: needs IProjectTreeSettingsProvider + IProjectRuleSnapshot (CPS SDK) -->
-    <!-- ProjectRootImageProjectTreePropertiesProvider — [AppliesTo] + [Order] + IProjectCapabilitiesService -->
+    <!-- ProjectRootImageProjectTreePropertiesProvider — [AppliesTo] + [Order] + IProjectCapabilitiesService,
+         all already satisfied by this shim; linked and building. -->
     <Compile Include="$(ProjectSystemSourceRoot)/src/Microsoft.VisualStudio.ProjectSystem.Managed/ProjectSystem/Tree/ProjectRootImageProjectTreePropertiesProvider.cs"
              Link="Linked/Tree/ProjectRootImageProjectTreePropertiesProvider.cs" />
 

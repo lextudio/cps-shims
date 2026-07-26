@@ -59,7 +59,7 @@ public static class SharpDevelopDependenciesSnapshotFactory
     /// only per-item add/remove — see docs/project-system.md, Slice 48), so this instead prunes
     /// against the current live project set after each full Solution Explorer rebuild.
     /// </summary>
-    internal static async Task PruneSessionsExceptAsync(IReadOnlyCollection<string> activeProjectPaths)
+    public static async Task PruneSessionsExceptAsync(IReadOnlyCollection<string> activeProjectPaths)
     {
         var stalePaths = SessionsByProjectPath.Keys.Except(activeProjectPaths, StringComparer.OrdinalIgnoreCase).ToImmutableArray();
         foreach (var path in stalePaths)
@@ -72,7 +72,7 @@ public static class SharpDevelopDependenciesSnapshotFactory
     }
 
     /// <summary>Disposes every session — call when the solution closes.</summary>
-    internal static Task ClearAllAsync() => PruneSessionsExceptAsync(Array.Empty<string>());
+    public static Task ClearAllAsync() => PruneSessionsExceptAsync(Array.Empty<string>());
 
     /// <summary>
     /// Builds the dependencies <see cref="MutableProjectTree"/> node for one project via the real
