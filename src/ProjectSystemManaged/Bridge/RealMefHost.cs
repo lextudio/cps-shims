@@ -6,7 +6,7 @@
 // resolvable through simple attributed discovery — real CPS handles that via a per-project
 // hierarchical MEF scope, which this shim does not model. Those still use
 // Dataflow/ManualComposition.cs's reflection-based field injection (see
-// Bridge/SharpDevelopDependenciesSnapshotFactory.cs). See docs/project-system.md (Slice 44).
+// Bridge/SharpDevelopDependenciesSnapshotFactory.cs). See externals/OpenDevelop/doc/technotes/project-system.md (Slice 44).
 
 using Microsoft.VisualStudio.Composition;
 using Microsoft.VisualStudio.ProjectSystem.Tree.Dependencies.Subscriptions.MSBuildDependencies;

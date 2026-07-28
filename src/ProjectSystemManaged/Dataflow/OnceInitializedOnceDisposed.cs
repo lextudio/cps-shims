@@ -2,7 +2,7 @@
 // Microsoft.VisualStudio.ProjectSystem.dll base assembly. Reconstructed here as a minimal
 // thread-safe lazy-init/dispose-once base, matching the public usage pattern in
 // MSBuildDependencySubscriber (EnsureInitialized() / Initialize() / Dispose(bool)).
-// See docs/project-system.md (Slice 41).
+// See externals/OpenDevelop/doc/technotes/project-system.md (Slice 41).
 
 namespace Microsoft.VisualStudio.ProjectSystem;
 

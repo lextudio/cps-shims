@@ -1,6 +1,6 @@
 // Clean-room stub. Microsoft.VisualStudio.Imaging.Interop.ImageMoniker is a VS SDK type.
 // We reproduce only the struct shape used by dotnet/project-system.
-// See docs/project-system.md.
+// See externals/OpenDevelop/doc/technotes/project-system.md.
 
 using System;
 

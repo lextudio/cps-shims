@@ -4,7 +4,7 @@
 // UnoDevelop has no per-TFM ConfiguredProject activation or JoinableTaskFactory-based threading
 // model yet, so these are minimal, mostly-inert implementations sufficient to compile and run
 // the linked subscriber pipeline against a single always-active configuration.
-// See docs/project-system.md (Slice 42).
+// See externals/OpenDevelop/doc/technotes/project-system.md (Slice 42).
 
 using System.Threading.Tasks.Dataflow;
 

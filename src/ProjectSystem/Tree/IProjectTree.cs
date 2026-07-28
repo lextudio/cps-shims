@@ -1,4 +1,4 @@
-// Clean-room reimplementation. See docs/project-system.md and memory/opensource-cps-shim.md.
+// Clean-room reimplementation. See externals/OpenDevelop/doc/technotes/project-system.md and memory/opensource-cps-shim.md.
 // Surface reconstructed from MIT dotnet/project-system usage only.
 
 using System.Collections.Generic;

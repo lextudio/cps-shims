@@ -6,7 +6,7 @@
 // (GetCustomAttribute<T>) matches subclasses. Declared here (rather than used directly via
 // `using System.Composition;`) purely so `using Microsoft.VisualStudio.Composition;` — what
 // upstream dotnet/project-system files actually import — resolves the same unqualified
-// [Export]/[Import]/[ImportMany] names. See docs/project-system.md (Slice 44).
+// [Export]/[Import]/[ImportMany] names. See externals/OpenDevelop/doc/technotes/project-system.md (Slice 44).
 //
 // ImportingConstructorAttribute is NOT wrapped here: the real System.Composition type is
 // sealed, so it can't be subclassed. Real VS MEF's constructor selection requires the exact

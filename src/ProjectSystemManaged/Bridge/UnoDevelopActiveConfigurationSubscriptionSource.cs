@@ -2,7 +2,7 @@
 // UnoDevelop gathers all dependency metadata up front (from live MSBuild evaluation or unloaded
 // project XML — see UnoDevelopProjectTreeProvider), so unlike a real CPS design-time build there
 // is exactly one "evaluation" to post per slice, not a stream of incremental updates over time.
-// See docs/project-system.md (Slice 43).
+// See externals/OpenDevelop/doc/technotes/project-system.md (Slice 43).
 
 using System.Threading.Tasks.Dataflow;
 using Microsoft.VisualStudio.ProjectSystem.Properties;

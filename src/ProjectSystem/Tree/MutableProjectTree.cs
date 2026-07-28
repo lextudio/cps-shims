@@ -1,4 +1,4 @@
-// Clean-room implementation. See docs/project-system.md.
+// Clean-room implementation. See externals/OpenDevelop/doc/technotes/project-system.md.
 
 using System;
 using System.Collections.Generic;

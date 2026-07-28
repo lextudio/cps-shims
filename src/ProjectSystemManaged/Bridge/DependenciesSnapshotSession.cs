@@ -2,7 +2,7 @@
 // slices 41/42, wired via CompositionScope, slice 45), kept alive across Solution Explorer refreshes
 // instead of rebuilt from scratch every call. Only the *evaluation data* changes between refreshes
 // (posted via UnoDevelopActiveConfigurationSubscriptionSource.PostUpdate) — the dataflow topology
-// (blocks, links, composed parts) is built once. See docs/project-system.md (Slice 47).
+// (blocks, links, composed parts) is built once. See externals/OpenDevelop/doc/technotes/project-system.md (Slice 47).
 
 using System.Threading.Tasks.Dataflow;
 using Microsoft.VisualStudio.ProjectSystem.Tree.Dependencies.Snapshot;

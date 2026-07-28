@@ -2,7 +2,7 @@
 // Microsoft.VisualStudio.ProjectSystem.dll base assembly. Reconstructed as a minimal
 // thread-safe async lazy-init/dispose-once base matching DependenciesSnapshotProvider's usage
 // (InitializeAsync() / InitializeCoreAsync(CancellationToken) / DisposeCoreAsync(bool)).
-// See docs/project-system.md (Slice 42).
+// See externals/OpenDevelop/doc/technotes/project-system.md (Slice 42).
 
 namespace Microsoft.VisualStudio.ProjectSystem;
 

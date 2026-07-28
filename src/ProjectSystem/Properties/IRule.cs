@@ -1,4 +1,4 @@
-// Clean-room stub. See docs/project-system.md.
+// Clean-room stub. See externals/OpenDevelop/doc/technotes/project-system.md.
 
 namespace Microsoft.VisualStudio.ProjectSystem.Properties;
 

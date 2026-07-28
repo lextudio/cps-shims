@@ -1,4 +1,4 @@
-// Clean-room reimplementation. See docs/project-system.md.
+// Clean-room reimplementation. See externals/OpenDevelop/doc/technotes/project-system.md.
 
 namespace Microsoft.VisualStudio.ProjectSystem;
 

@@ -1,7 +1,7 @@
 // Real "glue" over VS MEF for the one thing its public API doesn't support: constructing a part
 // that needs a specific per-call runtime instance (e.g. one project's UnconfiguredProject) in its
 // [ImportingConstructor], which plain AttributedPartDiscovery/ExportProvider can't parameterize
-// since discovery works off static types, not per-call arguments (see docs/project-system.md,
+// since discovery works off static types, not per-call arguments (see externals/OpenDevelop/doc/technotes/project-system.md,
 // Slice 44's "deliberately not attempted" note).
 //
 // Unlike Dataflow/ManualComposition.cs (slice 43), which hardcodes field names and a fixed value
@@ -9,7 +9,7 @@
 // attribute metadata via reflection: given a target type, it resolves constructor parameters and
 // ImportMany fields the same way a real MEF container would when *activating* a part — the parts
 // of composition that are genuinely per-call-instance-scoped, layered on top of the real
-// RealMefHost.ExportProvider for everything else. See docs/project-system.md (Slice 45).
+// RealMefHost.ExportProvider for everything else. See externals/OpenDevelop/doc/technotes/project-system.md (Slice 45).
 
 using System.Collections;
 using System.Linq.Expressions;

@@ -1,6 +1,6 @@
 // Clean-room stubs for CPS project configuration types.
 // Reconstructed from dotnet/project-system MIT usage only.
-// See docs/project-system.md.
+// See externals/OpenDevelop/doc/technotes/project-system.md.
 
 using System;
 using System.Collections.Generic;

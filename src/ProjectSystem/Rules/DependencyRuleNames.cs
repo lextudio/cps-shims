@@ -1,5 +1,5 @@
 // Clean-room constants for dependency item browse-object rules.
-// See docs/project-system.md.
+// See externals/OpenDevelop/doc/technotes/project-system.md.
 
 namespace Microsoft.VisualStudio.ProjectSystem;
 

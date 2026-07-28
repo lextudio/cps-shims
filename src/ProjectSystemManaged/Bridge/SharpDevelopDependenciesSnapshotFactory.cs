@@ -5,7 +5,7 @@
 // Since slice 47, the dataflow graph itself (DependenciesSnapshotSession) is kept alive per project
 // across calls rather than rebuilt from scratch every refresh — only new evaluation data is posted
 // into the existing graph. A session is discarded and rebuilt if a project's target framework set
-// changes (the graph's slice topology is fixed at construction). See docs/project-system.md
+// changes (the graph's slice topology is fixed at construction). See externals/OpenDevelop/doc/technotes/project-system.md
 // (Slices 43, 47).
 
 using Microsoft.VisualStudio.ProjectSystem.Tree.Dependencies.Snapshot;
@@ -56,7 +56,7 @@ public static class SharpDevelopDependenciesSnapshotFactory
     /// — the mechanism for reclaiming sessions for projects removed/unloaded from the solution or a
     /// closed solution (pass an empty collection). Detecting "this specific project was removed" via
     /// SharpDevelop's project events isn't reliable (there's no dedicated whole-project-removed event,
-    /// only per-item add/remove — see docs/project-system.md, Slice 48), so this instead prunes
+    /// only per-item add/remove — see externals/OpenDevelop/doc/technotes/project-system.md, Slice 48), so this instead prunes
     /// against the current live project set after each full Solution Explorer rebuild.
     /// </summary>
     public static async Task PruneSessionsExceptAsync(IReadOnlyCollection<string> activeProjectPaths)
@@ -81,7 +81,7 @@ public static class SharpDevelopDependenciesSnapshotFactory
     /// tree-construction path the imperative <see cref="DependencyTreeBridgeBuilder"/> already uses,
     /// so the result is a drop-in replacement wherever that path's <c>MutableProjectTree</c> is
     /// consumed. Returns null if no snapshot was produced (caller should fall back to
-    /// <see cref="DependencyTreeBridgeBuilder.BuildDependenciesTree"/>). See docs/project-system.md
+    /// <see cref="DependencyTreeBridgeBuilder.BuildDependenciesTree"/>). See externals/OpenDevelop/doc/technotes/project-system.md
     /// (Slice 46).
     /// </summary>
     public static async Task<MutableProjectTree?> BuildTreeAsync(

@@ -1,7 +1,7 @@
 // Clean-room stubs for CPS MEF contract attributes.
 // These come from the proprietary Microsoft.VisualStudio.ProjectSystem.SDK.
 // We reproduce only the attribute shape so upstream MIT code compiles unchanged.
-// See docs/project-system.md.
+// See externals/OpenDevelop/doc/technotes/project-system.md.
 
 using System;
 

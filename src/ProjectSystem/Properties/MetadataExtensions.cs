@@ -1,7 +1,7 @@
 // Clean-room reimplementation of the subset of MetadataExtensions used by
 // dotnet/project-system's dependency snapshot types.
 // GetProjectItemProperties is omitted (requires IProjectRuleSnapshot from CPS SDK).
-// See docs/project-system.md.
+// See externals/OpenDevelop/doc/technotes/project-system.md.
 
 using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;

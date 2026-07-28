@@ -1,7 +1,7 @@
 // Minimal concrete implementations of the CPS project-lifecycle/threading/fault-handling
 // services required to construct DependenciesSnapshotProvider (Dataflow/ActiveConfigurationServices.cs,
 // slice 42). UnoDevelop has no project-unload model, no JoinableTaskFactory-based threading, and
-// no dataflow fault-isolation service, so these are inert pass-throughs. See docs/project-system.md
+// no dataflow fault-isolation service, so these are inert pass-throughs. See externals/OpenDevelop/doc/technotes/project-system.md
 // (Slice 43).
 
 using System.Threading.Tasks.Dataflow;

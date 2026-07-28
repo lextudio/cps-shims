@@ -1,4 +1,4 @@
-// Clean-room reimplementation. See docs/project-system.md.
+// Clean-room reimplementation. See externals/OpenDevelop/doc/technotes/project-system.md.
 // Provides the IProjectTree extension methods used by dotnet/project-system.
 // The upstream IProjectTreeExtensions.cs pulls in IDependency / IProjectCatalogSnapshot
 // and other deep CPS dependencies; this shim covers only the methods the tree builders need.

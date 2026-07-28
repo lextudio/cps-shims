@@ -1,7 +1,7 @@
 // Clean-room stubs for CPS tree property provider interfaces.
 // These come from the proprietary CPS SDK; we reproduce only the surface
 // consumed by dotnet/project-system's AbstractSpecialFolderProjectTreePropertiesProvider.
-// See docs/project-system.md.
+// See externals/OpenDevelop/doc/technotes/project-system.md.
 
 using System.Collections.Immutable;
 

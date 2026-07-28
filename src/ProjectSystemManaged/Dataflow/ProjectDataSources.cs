@@ -5,7 +5,7 @@
 // this is a from-scratch "combine latest, merge versions" implementation — simpler than
 // upstream's (no back-pressure/consistency-window gating on out-of-order versions), but
 // behaviorally equivalent for UnoDevelop's single-writer-per-source usage.
-// See docs/project-system.md (Slice 42).
+// See externals/OpenDevelop/doc/technotes/project-system.md (Slice 42).
 
 using System.Threading.Tasks.Dataflow;
 

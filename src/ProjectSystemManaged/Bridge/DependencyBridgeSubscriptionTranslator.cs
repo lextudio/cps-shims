@@ -2,7 +2,7 @@
 // projects or unloaded project XML — see UnoDevelopProjectTreeProvider) into an
 // IProjectSubscriptionUpdate, the shape MSBuildDependencySubscriber expects from a real CPS
 // design-time build. This is the missing link between UnoDevelop's evaluation data and the
-// linked upstream dependency factories (slice 43 — see docs/project-system.md).
+// linked upstream dependency factories (slice 43 — see externals/OpenDevelop/doc/technotes/project-system.md).
 //
 // IMPORTANT: MSBuildDependencySubscriber.Transform() indexes ProjectChanges[unresolvedRuleName]
 // directly (not TryGetValue) for every registered factory, so every posted update MUST contain
@@ -32,7 +32,7 @@ internal static class DependencyBridgeSubscriptionTranslator
     /// The full set of MSBuild dependency factories UnoDevelop links, discovered via a real VS MEF
     /// <see cref="ExportProvider"/> (<see cref="RealMefHost"/>) rather than a hand-maintained list —
     /// this reflects whatever <c>[Export(typeof(IMSBuildDependencyFactory))]</c>-attributed classes
-    /// are actually linked into this assembly. See docs/project-system.md (Slice 44).
+    /// are actually linked into this assembly. See externals/OpenDevelop/doc/technotes/project-system.md (Slice 44).
     /// </summary>
     public static IReadOnlyList<MSBuildDependencyFactoryBase> AllFactories { get; } =
         RealMefHost.ExportProvider.GetExportedValues<IMSBuildDependencyFactory>()

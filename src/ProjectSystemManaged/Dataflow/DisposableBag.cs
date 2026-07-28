@@ -1,6 +1,6 @@
 // Clean-room stub matching CPS's Microsoft.VisualStudio.ProjectSystem.Utilities.DisposableBag
 // usage in collection-initializer form (`new DisposableBag { a, b, c }`).
-// See docs/project-system.md (Slice 41).
+// See externals/OpenDevelop/doc/technotes/project-system.md (Slice 41).
 
 namespace Microsoft.VisualStudio.ProjectSystem.Utilities;
 

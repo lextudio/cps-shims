@@ -3,7 +3,7 @@
 // ProjectValueDataSourceBase<T>) live in the closed Microsoft.VisualStudio.ProjectSystem
 // assembly, not in the MIT dotnet/project-system repo. Reconstructed here from the public
 // usage patterns in the linked upstream *.Managed subscriber files only (never decompiled).
-// See docs/project-system.md (Slice 37/38) and memory/opensource-cps-shim.md.
+// See externals/OpenDevelop/doc/technotes/project-system.md (Slice 37/38) and memory/opensource-cps-shim.md.
 
 using System.Threading.Tasks.Dataflow;
 

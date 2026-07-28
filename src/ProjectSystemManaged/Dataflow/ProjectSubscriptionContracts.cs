@@ -2,7 +2,7 @@
 // MSBuildDependencySubscriber. These types (IProjectSubscriptionUpdate, the rule-scoped
 // sources on IActiveConfigurationSubscriptionSource) live in the closed
 // Microsoft.VisualStudio.ProjectSystem.dll base assembly. Reconstructed from the public
-// usage pattern only. See docs/project-system.md (Slice 41).
+// usage pattern only. See externals/OpenDevelop/doc/technotes/project-system.md (Slice 41).
 //
 // NOTE: "SourceBlock" here is deliberately NOT System.Threading.Tasks.Dataflow.ISourceBlock<T> —
 // upstream's real rule-name-filtered LinkTo has no equivalent public single-predicate overload
