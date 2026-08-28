@@ -130,6 +130,11 @@ public sealed class MutableProjectTree : IProjectTree2
     {
         var copy = new MutableProjectTree(Caption, FilePath)
         {
+			// CPS updates a previously attached dependency by calling SetProperties() and
+			// then walking the returned node's Parent. A shallow copy must therefore keep
+			// its structural position; otherwise the second refresh of a dependency group
+			// fails at DependenciesTreeBuilder's Assumes.NotNull(parent).
+			Parent = Parent,
             Flags = Flags,
             BrowseObjectProperties = BrowseObjectProperties,
             Icon = Icon,
